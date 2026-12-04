@@ -1,0 +1,20 @@
+{
+  "name": "thop",
+  "package": "thop",
+  "version": "1.0.0",
+  "title": "مكتبة thop — مكتبة thop للغة APL للغة APL",
+  "description": "مكتبة thop للغة APL. كلمات عربية للغة APL تلف حزمة thop.",
+  "entry": "thop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "thop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "thop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-thop"
+}
