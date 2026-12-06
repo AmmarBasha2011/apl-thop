@@ -1,0 +1,62 @@
+{
+ "lib": "thop",
+ "top": "thop",
+ "roots": [
+  "thop"
+ ],
+ "title": "مكتبة thop — مكتبة thop للغة APL للغة APL",
+ "funcs": 28,
+ "consts": 3,
+ "mods": [
+  "thop",
+  "thop.profile",
+  "thop.rnn_hooks",
+  "thop.utils",
+  "thop.vision.basic_hooks",
+  "thop.vision.calc_func"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [
+  "thop.profile.profile",
+  "thop.profile.profile_origin"
+ ],
+ "names_preserved": 27,
+ "names_added": 4,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/fix/thop_published.json",
+ "func_items": {
+  "ثوب_رن_هوكس_عدد_جرو": "thop.rnn_hooks.count_gru",
+  "ثوب_رن_هوكس_عدد_جرو_سيل": "thop.rnn_hooks.count_gru_cell",
+  "ثوب_رن_هوكس_عدد_رن": "thop.rnn_hooks.count_rnn",
+  "ثوب_رن_هوكس_عدد_رن_سيل": "thop.rnn_hooks.count_rnn_cell",
+  "ثوب_رن_هوكس_عدد_لستم": "thop.rnn_hooks.count_lstm",
+  "ثوب_رن_هوكس_عدد_لستم_سيل": "thop.rnn_hooks.count_lstm_cell",
+  "ثوب_فيسيون_باسيك_هوكس_زيرو_وبس": "thop.vision.basic_hooks.zero_ops",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_اداب_افجبول": "thop.vision.basic_hooks.count_adap_avgpool",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_افجبول": "thop.vision.basic_hooks.count_avgpool",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_بريلو": "thop.vision.basic_hooks.count_prelu",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_بيلينير": "thop.vision.basic_hooks.count_bilinear",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_سوفتماكس": "thop.vision.basic_hooks.count_softmax",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_كونف_ند": "thop.vision.basic_hooks.count_convNd",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_كونفت_ند": "thop.vision.basic_hooks.count_convtNd",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_لينير": "thop.vision.basic_hooks.count_linear",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_مولتيهيد_اتينتيون": "thop.vision.basic_hooks.count_multihead_attention",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_نورماليزاتيون": "thop.vision.basic_hooks.count_normalization",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_وبسامبل": "thop.vision.basic_hooks.count_upsample",
+  "ثوب_فيسيون_باسيك_هوكس_عدد_يمبيدينج": "thop.vision.basic_hooks.count_embedding",
+  "ثوب_فيسيون_كالك_فونك_كالكولات_باراميتيرس": "thop.vision.calc_func.calculate_parameters",
+  "ثوب_فيسيون_كالك_فونك_كالكولات_زيرو_وبس": "thop.vision.calc_func.calculate_zero_ops",
+  "ثوب_فيسيون_كالك_فونك_كالكولات_سوفتماكس": "thop.vision.calc_func.calculate_softmax",
+  "ثوب_فيسيون_كالك_فونك_كالكولات_كونف_2_د_فلوبس": "thop.vision.calc_func.calculate_conv2d_flops",
+  "ثوب_فيسيون_كالك_فونك_كالكولات_لينير": "thop.vision.calc_func.calculate_linear",
+  "ثوب_فيسيون_كالك_فونك_كالكولات_نورم": "thop.vision.calc_func.calculate_norm",
+  "ثوب_فيسيون_كالك_فونك_ل_برود": "thop.vision.calc_func.l_prod",
+  "ثوب_وتيلس_كليفير_فورمات": "thop.utils.clever_format",
+  "ثوب_وتيلس_كولورفول_برينت": "thop.utils.colorful_print"
+ },
+ "const_items": {
+  "ثوب_وتيلس_COLOR_GREEN": "thop.utils.COLOR_GREEN",
+  "ثوب_وتيلس_COLOR_RED": "thop.utils.COLOR_RED",
+  "ثوب_وتيلس_COLOR_يلو": "thop.utils.COLOR_YELLOW"
+ }
+}
