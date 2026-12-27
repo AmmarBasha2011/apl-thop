@@ -1,20 +1,21 @@
 {
- "name": "thop",
- "package": "thop",
- "version": "1.0.0",
- "title": "مكتبة thop للغة APL",
- "description": "عدّ عمليات نماذج PyTorch بأسماء عربية: الطبقات والمعاملات.",
- "entry": "thop_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "thop"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "thop"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-thop"
+  "name": "thop",
+  "package": "thop",
+  "version": "1.0.0",
+  "title": "مكتبة thop للغة APL",
+  "description": "عدّ عمليات نماذج PyTorch بأسماء عربية: الطبقات والمعاملات. numpy (~14 MB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "thop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "thop",
+    "numpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "thop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-thop"
 }
